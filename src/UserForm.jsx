@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 
 const UserForm = () => {
-  // 1. State Management: Use a single object formData with useState
   const [formData, setFormData] = useState({
     name: '',
     surname: '',
@@ -9,10 +8,8 @@ const UserForm = () => {
     email: ''
   });
 
-  // 4. Handling Changes: Reusable handleChange function
   const handleChange = (e) => {
     const { name, value } = e.target;
-    // Uses the spread operator and computed property names to update state
     setFormData((prevData) => ({
       ...prevData,
       [name]: value
@@ -82,7 +79,6 @@ const UserForm = () => {
         </form>
       </div>
 
-      {/* Preview Section */}
       <div className="flex-1 relative group">
         <div className="absolute inset-0 bg-gradient-to-br from-primary-accent/20 to-purple-600/20 blur-2xl rounded-3xl transform group-hover:scale-105 transition-transform duration-700 ease-in-out"></div>
         <div className="bg-gray-900/80 backdrop-blur-xl p-8 rounded-3xl border border-white/10 flex flex-col relative h-full shadow-2xl">
